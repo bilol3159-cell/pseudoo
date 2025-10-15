@@ -1,0 +1,65 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+
+.Black{
+    width: 250px;
+    height: 250px;
+    background-color: black;
+    transition: 1s;
+}
+.Black:hover{
+   transition: 1s;
+   background-color: blanchedalmond;
+   border-radius: 25px;
+   cursor: pointer;
+   transform: rotate(400deg);
+}
+
+
+.Blue{
+    width: 250px;
+    height: 250px;
+    background-color: rgb(0, 4, 255);
+    transition: 1s;
+}
+.Blue:hover{
+   transition: 1s;
+   background-color: rgb(73, 62, 144);
+   border-radius: 25px;
+   cursor: pointer;
+   margin-top: 100px;
+}
+
+.white{
+    width: 250px;
+    height: 250px;
+    background-color: rgb(255, 255, 255);
+    transition: 1s;
+}
+.white:hover{
+   transition: 1s;
+   background-color: rgb(255, 153, 0);
+   border-radius: 25px;
+   cursor: pointer;
+   width: 250px;
+   height: 250px;
+}
